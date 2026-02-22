@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Input", "nodeCategory": "input"},
+    {"id": "coping_mechanic_agent", "type": "Agent", "label": "Coping Mechanic Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Agent Response", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "coping_mechanic_agent"},
+    {"source": "coping_mechanic_agent", "target": "output_node"}
+  ]
+}

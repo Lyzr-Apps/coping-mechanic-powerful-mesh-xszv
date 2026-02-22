@@ -1,0 +1,30 @@
+{
+  "agent_name": "Coping Mechanic Agent",
+  "agent_id": "699a709cc1653e1be7d961d6",
+  "description": "A brutally honest yet compassionate conversational guide that helps users confront difficult life realities.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "session_summary": "string",
+    "insights": [
+      "string"
+    ],
+    "action_items": [
+      "string"
+    ],
+    "category": "string"
+  },
+  "example_response": {
+    "response": "The agent's conversational response to the user",
+    "session_summary": "A brief one-line summary of the current conversation topic",
+    "insights": [
+      "sample string"
+    ],
+    "action_items": [
+      "sample string"
+    ],
+    "category": "The challenge category being discussed"
+  }
+}
